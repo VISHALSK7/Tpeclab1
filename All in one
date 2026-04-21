@@ -500,3 +500,104 @@ add(T,n, k, x);
 return 0;
 }
 
+O/P
+🔥 PART A – REGULAR
+1. Insertion Sort – Part 1
+Input
+5
+2 4 6 8 3
+Output
+2 4 6 8 8
+2 4 6 6 8
+2 4 4 6 8
+2 3 4 6 8
+2. Insertion Sort – Part 2
+Input
+6
+1 4 3 5 6 2
+Output
+1 4 3 5 6 2
+1 3 4 5 6 2
+1 3 4 5 6 2
+1 3 4 5 6 2
+1 2 3 4 5 6
+3. Compare the Triplets
+Input
+5 6 7
+3 6 10
+Output
+1 1
+4. Diagonal Difference
+Input
+3
+11 2 4
+4 5 6
+10 8 -12
+Output
+15
+5. Counting Sort 1
+Input
+5
+1 1 3 2 1
+Output
+0 3 1 1 0 0 0 0 0 0 ... (till 100 values)
+
+👉 Full output has 100 numbers (frequency array)
+
+6. Non-Divisible Subset
+Input
+4 3
+1 7 2 4
+Output
+3
+7. Counter Game
+Input
+1
+6
+Output
+Richard
+🔥 PART B – ADDITIONAL
+8. Closest Numbers
+Input
+6
+4 2 1 3 6 8
+Output
+1 2 2 3 3 4
+9. Ice Cream Parlor
+Input
+1
+4
+5
+1 4 5 3 2
+Output
+1 4
+10. Maximizing XOR
+Input
+10
+15
+Output
+7
+11. Sum vs XOR
+Input
+5
+Output
+2
+12. Flipping Bits
+Input
+1
+2147483647
+Output
+2147483648
+13. Mark and Toys
+Input
+7
+50
+1 12 5 111 200 1000 10
+Output
+4
+14. Greedy Florist
+Input
+3 3
+2 5 6
+Output
+13
